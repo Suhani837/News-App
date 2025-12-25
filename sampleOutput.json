@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "totalResults": 10,
+  "articles": [
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "How curry for Christmas dinner helps us avoid child meltdowns",
+      "description": "Four ways to keep the magic without the meltdowns and create stress-free festive fun for children.",
+      "url": "https://www.bbc.co.uk/news/articles/c3v1n95p31go",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a474/live/f972dd20-da87-11f0-ad83-3fe81c076d4b.jpg",
+      "publishedAt": "2025-12-17T07:52:26.2496994Z",
+      "content": "George once clung to an idealised, movie-style Christmas - perfectly wrapped presents, big meals and a bustling house. \r\nBut two of his children have autism and the unpredictability and crowds quickl… [+669 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Nick Reiner charged with his parents Rob and Michele murders",
+      "description": "Rob Reiner, the Hollywood director, and his wife Michele were both found dead with stab wounds on Sunday.",
+      "url": "https://www.bbc.co.uk/news/articles/c5yjv5md3jzo",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/65d3/live/00fab7e0-dacc-11f0-aae2-2191c0e48a3b.jpg",
+      "publishedAt": "2025-12-17T07:52:22.7505696Z",
+      "content": "The charges also include a \"special allegation\" that Reiner used a knife.\r\nDuring a news conference on Tuesday, Mr Hochman said no decision had been made about whether prosecutors would seek the deat… [+576 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Alleged Bondi gunman charged with 15 counts of murder",
+      "description": "Naveed Akram, 24, faces 59 charges in total following the attack at Sydney's Bondi Beach on Sunday.",
+      "url": "https://www.bbc.co.uk/news/articles/c98nm1ry38jo",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0f2c/live/60f697b0-1203-11ef-82e8-cd354766a224.png",
+      "publishedAt": "2025-12-17T06:37:20.547599Z",
+      "content": "Akram also faces 40 charges of causing grievous bodily harm with intent to murder, as well as one charge of causing a public display of a prohibited terrorist organisation symbol.\r\nHe was critically … [+1106 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "The two sides of Liverpool parade attacker Paul Doyle",
+      "description": "For 32 years Paul Doyle lived a blameless life, but in his past were signs of a violent temper.",
+      "url": "https://www.bbc.co.uk/news/articles/c33mpgr81zro",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e3dd/live/b107bdd0-d6b3-11f0-869d-bbedf17d59c0.jpg",
+      "publishedAt": "2025-12-17T05:22:24.5156539Z",
+      "content": "Those who worked with him in various companies across the UK, including fellow ex-soldier Mike Hern, told the BBC he was a well-liked colleague. \r\nMr Hern described him as a \"mentor\" with a \"good sen… [+870 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Newspaper headlines: 'UK to rejoin Erasmus' and 'BBC comes out fighting'",
+      "description": "The UK set to rejoin the EU student exchange programme and the BBC's response to Donald Trump's defamation lawsuit feature in Wednesday's papers.",
+      "url": "https://www.bbc.co.uk/news/articles/cn4dv7m3e28o",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/69b2/live/746a4790-daea-11f0-a8dc-93c15fe68710.jpg",
+      "publishedAt": "2025-12-17T02:37:24.4535822Z",
+      "content": "Image caption, There's a mix of stories on the front pages of Wednesday's papers. The UK is set to rejoin Erasmus, the EU's student exchange programme, with the announcement expected on Wednesday, th… [+286 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Essay cheating at universities an 'open secret' despite new law",
+      "description": "An essay mill owner says he's made millions, while an ex-lecturer says he quit due to rife cheating.",
+      "url": "https://www.bbc.co.uk/news/articles/cn8er32715do",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6dce/live/709a2c90-ce90-11f0-a3de-17b3978993a3.jpg",
+      "publishedAt": "2025-12-17T01:07:29.7501266Z",
+      "content": "The University of Lincoln was one of the most extreme examples, with 78% of 387 investigations involving non-UK students, who make up only 22% of the institution's student population.\r\nA spokesperson… [+1560 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Patients warned to expect disruption as doctor strike begins",
+      "description": "British Medical Association members start 14th walkout of pay dispute in England at 07:00 on Wednesday.",
+      "url": "https://www.bbc.co.uk/news/articles/c98nqz29vg2o",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2094/live/9baee790-daa7-11f0-b825-331725716d67.jpg",
+      "publishedAt": "2025-12-17T01:07:27.5631702Z",
+      "content": "In the two most recent strikes in July and November NHS England said it was able to keep the majority of non-urgent operations and treatments, such as hip and knee replacements, going.\r\nBut NHS Engla… [+1961 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Timothée Chalamet on Marty Supreme, his twenties and his love of Susan Boyle",
+      "description": "The US actor is tipped for an Oscar nomination for his portrayal of table tennis star Marty Mauser.",
+      "url": "https://www.bbc.co.uk/news/articles/clyd1m47rkro",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0323/live/3ab64720-dab7-11f0-b2d6-8b03c56348b7.jpg",
+      "publishedAt": "2025-12-17T01:07:24.561574Z",
+      "content": "One thing that is totally clear, is his love of the big screen.\r\nIn the same month that Netflix has announced its intention to buy one of the major film studios, Warner Bros, Marty Supreme is a film … [+1384 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Trump says he's ordering blockade on oil tankers in and out of Venezuela",
+      "description": "It comes a week after the US seized an oil tanker off the coast of Venezuela and as the Trump administration increases pressure on the country's government.",
+      "url": "https://www.bbc.co.uk/news/articles/c4gej5ezyypo",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/10fc/live/817c7740-dae1-11f0-8299-e36926c6470a.jpg",
+      "publishedAt": "2025-12-17T01:07:21.6091813Z",
+      "content": "The price of US crude oil rose after Trump's announcement. On Tuesday evening, US time, it was trading at about $56 a barrel, up around 1.3% on the day.\r\nIn the post, the US president said Venezuela … [+1809 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Erasmus scheme to return for UK students, BBC understands",
+      "description": "The UK had ended its participation in the scheme in 2020 after agreeing a Brexit deal with the EU.",
+      "url": "https://www.bbc.co.uk/news/articles/cg4ng7ee9vwo",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e9ed/live/dc9209f0-daa6-11f0-b825-331725716d67.jpg",
+      "publishedAt": "2025-12-16T20:22:23.9204732Z",
+      "content": "Prime Minister Keir Starmer had suggested in May that a youth mobility scheme could be part of a new deal with the EU.\r\nThe BBC understands that UK students will be able to participate in the Erasmus… [+1984 chars]"
+    }
+  ]
+}
